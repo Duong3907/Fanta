@@ -1,4 +1,5 @@
 # Fanta
+Mod no work or no version in 1.21.1
 <html><body><ul>
 	<li><a href="https://www.curseforge.com/projects/1484768">Alex's Mobs Delight</a> [1.0.6] by BF_Meow, rawchickenNEG (alexsmobsdelight-1.0.6.jar.disabled)</li>
 	<li><a href="https://www.curseforge.com/projects/975640">Alex's Mobs Interaction</a> [6.0] by The Crimson,Reimainder,Drullkus (alexsmobsinteraction-6.0-all.jar.disabled)</li>
